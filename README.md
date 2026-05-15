@@ -1,2 +1,20 @@
-# ecommerce_pricing_agent
-构建一个适用于电商平台（淘宝 / 京东 / 拼多多 / Amazon / Shopee 等）的 AI 智能定价 Agent：  核心能力：  自动爬取竞品价格、库存、销量、评价 自动分析市场变化趋势 AI 推理不同调价策略对销量的影响 自动生成调价建议报告 高置信度自动执行调价 支持定时任务 + 数据看板 + 规则引擎
+# 电商智能选品 / 动态定价 Agent
+
+AI + 电商 + 数据分析 + 自动调价系统
+
+## 技术栈
+
+- FastAPI
+- LangChain
+- Playwright
+- MySQL
+- Redis
+- Vue3
+- Docker
+
+## 启动
+
+```bash
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
